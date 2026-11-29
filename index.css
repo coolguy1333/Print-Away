@@ -20,6 +20,11 @@ body {
   padding: 0;
 }
 
+/* Keep anchor targets (#services, #contact...) below the sticky header. */
+html {
+  scroll-padding-top: 4.5rem;
+}
+
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   color: var(--ink);
