@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.0](https://github.com/coolguy1333/Print-Away/compare/v1.0.1...v1.1.0) (2026-11-29)
+
+
+### Features
+
+* phone layout and smaller images ([bba2cc2](https://github.com/coolguy1333/Print-Away/commit/bba2cc2a1ee2f61494f3c8f18679477ad4810710))
+* show the section links and call now button on phones ([774b6e5](https://github.com/coolguy1333/Print-Away/commit/774b6e52a80696e6081ca01835dcc3bc7a75228e))
+
+
+### Performance Improvements
+
+* shrink the logo images ([962bc29](https://github.com/coolguy1333/Print-Away/commit/962bc29ed16a688e5ad03830c2751ed0aec82a45))
+
 ## [1.0.1](https://github.com/coolguy1333/Print-Away/compare/v1.0.0...v1.0.1) (2026-11-29)
 
 
