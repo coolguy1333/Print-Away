@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.1](https://github.com/coolguy1333/Print-Away/compare/v1.1.0...v1.1.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* harden workflows and strip BOM from index.html ([dbc85ed](https://github.com/coolguy1333/Print-Away/commit/dbc85ed0476378c0736d802593eb832203298b2e))
+* remove UTF-8 BOM from index.html ([388e59c](https://github.com/coolguy1333/Print-Away/commit/388e59cc7ecaac0c27bb9ab9e410d189b03df8e7))
+
 ## [1.1.0](https://github.com/coolguy1333/Print-Away/compare/v1.0.1...v1.1.0) (2026-11-29)
 
 
