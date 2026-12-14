@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.2](https://github.com/coolguy1333/Print-Away/compare/v1.1.1...v1.1.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* replace personal email with routing address ([f86104e](https://github.com/coolguy1333/Print-Away/commit/f86104ef77499901aea873c467cf381192700c16))
+* replace personal email with routing address ([005613f](https://github.com/coolguy1333/Print-Away/commit/005613f8258ed290880fbd584d2442d9292d6aa9))
+* write the contact email in lowercase ([8904bc9](https://github.com/coolguy1333/Print-Away/commit/8904bc9602bd09c9f60deb46b776e4390f31e819))
+
 ## [1.1.1](https://github.com/coolguy1333/Print-Away/compare/v1.1.0...v1.1.1) (2026-12-05)
 
 
