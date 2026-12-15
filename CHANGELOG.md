@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.3](https://github.com/coolguy1333/Print-Away/compare/v1.1.2...v1.1.3) (2026-12-15)
+
+
+### Bug Fixes
+
+* remove owner-specific setup details ([eedad44](https://github.com/coolguy1333/Print-Away/commit/eedad443ddf99e89ac9aa2704a81f89f48a690ff))
+* remove owner-specific setup details ([fa8639d](https://github.com/coolguy1333/Print-Away/commit/fa8639d3979826b370fd9de81d7e83bf01a99e53))
+
 ## [1.1.2](https://github.com/coolguy1333/Print-Away/compare/v1.1.1...v1.1.2) (2026-12-14)
 
 
